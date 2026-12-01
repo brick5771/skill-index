@@ -1,5 +1,9 @@
 # skill-index
 
+[![CI](https://github.com/brick5771/skill-index/actions/workflows/ci.yml/badge.svg)](https://github.com/brick5771/skill-index/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![skills.sh](https://img.shields.io/badge/skills.sh-00--skill--index-0f766e)](https://www.skills.sh/brick5771/skill-index/00-skill-index)
+
 [繁體中文](README.zh-TW.md)
 
 A local skill catalog and pinned `00-skill-index` router for Google Antigravity, Claude Code, Codex, and Gemini CLI. It keeps track of every skill installed on your disk, catches skills hidden by context budget limits, and asks if you want to load one before starting a task.

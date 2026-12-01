@@ -1,5 +1,9 @@
 # skill-index
 
+[![CI](https://github.com/brick5771/skill-index/actions/workflows/ci.yml/badge.svg)](https://github.com/brick5771/skill-index/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![skills.sh](https://img.shields.io/badge/skills.sh-00--skill--index-0f766e)](https://www.skills.sh/brick5771/skill-index/00-skill-index)
+
 [English](README.md)
 
 給 Google Antigravity、Claude Code、Codex、Gemini CLI 用的本機技能總目錄與置頂路由器（`00-skill-index`）。它會把你硬碟裡裝過的所有 Skill 抄成一份總表，連被系統上下文上限隱藏的技能都找得回來；開工前還會先問你要不要開啟相關技能，同意後再照路徑載入。
